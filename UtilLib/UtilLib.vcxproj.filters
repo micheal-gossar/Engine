@@ -4,14 +4,14 @@
     <ClInclude Include="pch.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="Window\SplashWindow.hpp" />
-    <ClInclude Include="Window\DXW\BaseWindow.hpp">
-      <Filter>Window\DXWindows</Filter>
-    </ClInclude>
     <ClInclude Include="Window\MainWindow.hpp">
       <Filter>Window</Filter>
     </ClInclude>
-    <ClInclude Include="BaseWindow.hpp">
+    <ClInclude Include="Window\VWindows\BaseWindow.hpp">
       <Filter>Window\VWindows</Filter>
+    </ClInclude>
+    <ClInclude Include="Window\DXWindows\BaseWindow.hpp">
+      <Filter>Window\DXWindows</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
