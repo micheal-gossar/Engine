@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Window\SplashWindow.hpp" />
+    <ClInclude Include="Window\DXW\BaseWindow.hpp">
+      <Filter>Window\DXWindows</Filter>
+    </ClInclude>
+    <ClInclude Include="Window\MainWindow.hpp">
+      <Filter>Window</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseWindow.hpp">
+      <Filter>Window\VWindows</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Window">
+      <UniqueIdentifier>{d41f9d4a-8ccb-45d5-8229-50663d75ec65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Window\DXWindows">
+      <UniqueIdentifier>{ca470afb-dc3e-4421-9b3c-a6942c50d390}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Window\VWindows">
+      <UniqueIdentifier>{69ee94d1-70d9-4085-ad7b-8669f1f7f269}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

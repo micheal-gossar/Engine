@@ -1,0 +1,44 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZeGame", "ZeGame\ZeGame.vcxproj", "{43624259-453F-46C0-9CCD-F9256CED56B1}"
+	ProjectSection(ProjectDependencies) = postProject
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041} = {5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UtilLib", "UtilLib\UtilLib.vcxproj", "{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Debug|x64 = Debug|x64
+		Release|Win32 = Release|Win32
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43624259-453F-46C0-9CCD-F9256CED56B1}.Debug|Win32.ActiveCfg = Debug|Win32
+		{43624259-453F-46C0-9CCD-F9256CED56B1}.Debug|Win32.Build.0 = Debug|Win32
+		{43624259-453F-46C0-9CCD-F9256CED56B1}.Debug|x64.ActiveCfg = Debug|x64
+		{43624259-453F-46C0-9CCD-F9256CED56B1}.Debug|x64.Build.0 = Debug|x64
+		{43624259-453F-46C0-9CCD-F9256CED56B1}.Release|Win32.ActiveCfg = Release|Win32
+		{43624259-453F-46C0-9CCD-F9256CED56B1}.Release|Win32.Build.0 = Release|Win32
+		{43624259-453F-46C0-9CCD-F9256CED56B1}.Release|x64.ActiveCfg = Release|x64
+		{43624259-453F-46C0-9CCD-F9256CED56B1}.Release|x64.Build.0 = Release|x64
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}.Debug|Win32.ActiveCfg = Debug|Win32
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}.Debug|Win32.Build.0 = Debug|Win32
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}.Debug|x64.ActiveCfg = Debug|x64
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}.Debug|x64.Build.0 = Debug|x64
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}.Release|Win32.ActiveCfg = Release|Win32
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}.Release|Win32.Build.0 = Release|Win32
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}.Release|x64.ActiveCfg = Release|x64
+		{5E619B7F-89F5-4900-B1BB-0D5CC1DB8041}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C5A4B2E-9D3F-4A1C-8E7F-6B5A3D2C1E9F}
+	EndGlobalSection
+EndGlobal
