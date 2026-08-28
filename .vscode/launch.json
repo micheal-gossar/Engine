@@ -2,15 +2,15 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Debug ZeGame (x64)",
+      "name": "Debug UtilEngine (x64)",
       "type": "cppvsdbg",
       "request": "launch",
-      "program": "${workspaceFolder}\\x64\\Debug\\ZeGame.exe",
+      "program": "${workspaceFolder}\\x64\\Debug\\UtilEngine.exe",
       "args": [],
       "stopAtEntry": false,
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
-      "preLaunchTask": "Build ZeGame (Debug x64)"
+      "preLaunchTask": "Build UtilEngine (Debug x64)"
     }
   ]
 }

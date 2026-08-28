@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Build ZeGame (Debug x64)",
+      "label": "Build UtilEngine (Debug x64)",
       "type": "process",
       "command": "powershell.exe",
       "args": [
@@ -10,7 +10,7 @@
         "-ExecutionPolicy",
         "Bypass",
         "-Command",
-        "$vswhere = Join-Path ([Environment]::GetFolderPath('ProgramFilesX86')) 'Microsoft Visual Studio\\Installer\\vswhere.exe'; $msbuild = & $vswhere -latest -products * -requires Microsoft.Component.MSBuild -find 'MSBuild\\**\\Bin\\MSBuild.exe' | Select-Object -First 1; if (-not $msbuild) { throw 'Visual Studio MSBuild was not found.' }; & $msbuild '${workspaceFolder}\\ZeGame.sln' /m /p:Configuration=Debug /p:Platform=x64 /verbosity:minimal"
+        "$vswhere = Join-Path ([Environment]::GetFolderPath('ProgramFilesX86')) 'Microsoft Visual Studio\\Installer\\vswhere.exe'; $msbuild = & $vswhere -latest -products * -requires Microsoft.Component.MSBuild -find 'MSBuild\\**\\Bin\\MSBuild.exe' | Select-Object -First 1; if (-not $msbuild) { throw 'Visual Studio MSBuild was not found.' }; & $msbuild '${workspaceFolder}\\UtilEngine.sln' /m /p:Configuration=Debug /p:Platform=x64 /verbosity:minimal"
       ],
       "options": {
         "cwd": "${workspaceFolder}"
@@ -22,7 +22,7 @@
       }
     },
     {
-      "label": "Build ZeGame (Release x64)",
+      "label": "Build UtilEngine (Release x64)",
       "type": "process",
       "command": "powershell.exe",
       "args": [
@@ -30,7 +30,7 @@
         "-ExecutionPolicy",
         "Bypass",
         "-Command",
-        "$vswhere = Join-Path ([Environment]::GetFolderPath('ProgramFilesX86')) 'Microsoft Visual Studio\\Installer\\vswhere.exe'; $msbuild = & $vswhere -latest -products * -requires Microsoft.Component.MSBuild -find 'MSBuild\\**\\Bin\\MSBuild.exe' | Select-Object -First 1; if (-not $msbuild) { throw 'Visual Studio MSBuild was not found.' }; & $msbuild '${workspaceFolder}\\ZeGame.sln' /m /p:Configuration=Release /p:Platform=x64 /verbosity:minimal"
+        "$vswhere = Join-Path ([Environment]::GetFolderPath('ProgramFilesX86')) 'Microsoft Visual Studio\\Installer\\vswhere.exe'; $msbuild = & $vswhere -latest -products * -requires Microsoft.Component.MSBuild -find 'MSBuild\\**\\Bin\\MSBuild.exe' | Select-Object -First 1; if (-not $msbuild) { throw 'Visual Studio MSBuild was not found.' }; & $msbuild '${workspaceFolder}\\UtilEngine.sln' /m /p:Configuration=Release /p:Platform=x64 /verbosity:minimal"
       ],
       "options": {
         "cwd": "${workspaceFolder}"
@@ -38,7 +38,7 @@
       "problemMatcher": "$msCompile"
     },
     {
-      "label": "Clean ZeGame (Debug x64)",
+      "label": "Clean UtilEngine (Debug x64)",
       "type": "process",
       "command": "powershell.exe",
       "args": [
@@ -46,7 +46,7 @@
         "-ExecutionPolicy",
         "Bypass",
         "-Command",
-        "$vswhere = Join-Path ([Environment]::GetFolderPath('ProgramFilesX86')) 'Microsoft Visual Studio\\Installer\\vswhere.exe'; $msbuild = & $vswhere -latest -products * -requires Microsoft.Component.MSBuild -find 'MSBuild\\**\\Bin\\MSBuild.exe' | Select-Object -First 1; if (-not $msbuild) { throw 'Visual Studio MSBuild was not found.' }; & $msbuild '${workspaceFolder}\\ZeGame.sln' /t:Clean /p:Configuration=Debug /p:Platform=x64 /verbosity:minimal"
+        "$vswhere = Join-Path ([Environment]::GetFolderPath('ProgramFilesX86')) 'Microsoft Visual Studio\\Installer\\vswhere.exe'; $msbuild = & $vswhere -latest -products * -requires Microsoft.Component.MSBuild -find 'MSBuild\\**\\Bin\\MSBuild.exe' | Select-Object -First 1; if (-not $msbuild) { throw 'Visual Studio MSBuild was not found.' }; & $msbuild '${workspaceFolder}\\UtilEngine.sln' /t:Clean /p:Configuration=Debug /p:Platform=x64 /verbosity:minimal"
       ],
       "options": {
         "cwd": "${workspaceFolder}"

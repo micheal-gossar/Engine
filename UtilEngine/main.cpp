@@ -2,7 +2,7 @@
 #include "../UtilLib/GraphicsAPI.h"
 
 int main() {
-    std::cout << "ZeGame Application\n";
+    std::cout << "UtilEngine Application\n";
     std::cout << "Testing Graphics API from UtilLib...\n\n";
 
     // Test DirectX

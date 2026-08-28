@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ZeGame.vcxproj" />
+  <Project Path="UtilEngine.vcxproj" />
 </Solution>
