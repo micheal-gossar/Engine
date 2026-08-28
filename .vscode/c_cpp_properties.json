@@ -1,0 +1,25 @@
+{
+  "configurations": [
+    {
+      "name": "Win32-x64-Debug",
+      "compilerPath": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.16.27023/bin/HostX64/x64/cl.exe",
+      "intelliSenseMode": "windows-msvc-x64",
+      "cStandard": "c17",
+      "cppStandard": "c++20",
+      "includePath": [
+        "${workspaceFolder}/UtilLib",
+        "${workspaceFolder}/external/SDL3/include",
+        "${workspaceFolder}/external/Vulkan-Headers/include",
+        "C:/VulkanSDK/1.4.357.0/Include",
+        "${env:VULKAN_SDK}/Include"
+      ],
+      "defines": [
+        "_DEBUG",
+        "_CONSOLE",
+        "UTILLIB_EXPORTS"
+      ],
+      "windowsSdkVersion": "10.0"
+    }
+  ],
+  "version": 4
+}

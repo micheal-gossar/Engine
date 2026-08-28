@@ -135,7 +135,8 @@
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
     <PostBuildEvent>
-      <Command>xcopy /y /d "$(SolutionDir)x64\$(Configuration)\UtilLib.dll" "$(OutDir)"</Command>
+      <Command>xcopy /y /d "$(SolutionDir)x64\$(Configuration)\UtilLib.dll" "$(OutDir)"
+    xcopy /y /d "$(SolutionDir)external\SDL3\lib\x64\SDL3.dll" "$(OutDir)"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -159,7 +160,8 @@
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
     <PostBuildEvent>
-      <Command>xcopy /y /d "$(SolutionDir)x64\$(Configuration)\UtilLib.dll" "$(OutDir)"</Command>
+      <Command>xcopy /y /d "$(SolutionDir)x64\$(Configuration)\UtilLib.dll" "$(OutDir)"
+    xcopy /y /d "$(SolutionDir)external\SDL3\lib\x64\SDL3.dll" "$(OutDir)"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
